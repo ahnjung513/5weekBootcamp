@@ -4,11 +4,46 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <title>Document</title>
+    <title>자기소개페이지</title>
 </head>
 <body>
-    <div class="box">A</div>
-    <div id="special">B</div>
-    <div class="box">C</div>
+    <div id="myinfoBox">
+        <div id="head_color"></div>
+        <div id="main">
+            <div id="topBox">
+                <img src="img/me.jpg" id="myimg" alt="img">
+                <div id="mytext">
+                    <h1 >조안정</h1>
+                    <p>연세대학교 미래캠퍼스 재학중입니다.</p>
+
+                    <div class="myinfo">
+                        <div class="myinfo_title">전공</div>
+                        <div class="myinfo_content">소프트웨어전공, 디지털아트학전공</div>
+                    </div>
+                    <div class="myinfo">
+                        <div class="myinfo_title">관심 분야</div>
+                        <div class="myinfo_content">프론트엔드, 풀스택, 디자인엔지니어</div>
+                    </div>
+                    <div class="myinfo">
+                        <div class="myinfo_title">MBTI</div>
+                        <div class="myinfo_content">ISTJ</div>
+                    </div>
+                    <div class="myinfo">
+                        <div class="myinfo_title">취미</div>
+                        <div class="myinfo_content">릴스보기, 음악 듣기, DIY</div>
+                    </div>
+                </div>
+            </div>
+            <div id="targetBox">
+                <h3>2027년 목표</h3>
+                <input type="checkbox" class="target" name="target" value="1"> <span>대학교 졸업하기</span> </br>
+                <input type="checkbox" class="target" name="target" value="2"> <span>포트폴리오 완성하기</span> </br>
+                <input type="checkbox" class="target" name="target" value="3"> <span>정보처리기사 자격증 취득하기</span> </br>
+                <input type="checkbox" class="target" name="target" value="4"> <span>웹디자인개발기능사 자격증 취득하기</span> </br>
+                <input type="checkbox" class="target" name="target" value="5"> <span>인턴십 도전하기</span> </br>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
 </body>
 </html>

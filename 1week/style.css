@@ -1,11 +1,114 @@
-.box {
-    width: 100px;
-    height: 100px;
-    background-color: lightgreen;
+*{
+    box-sizing: border-box;
 }
 
-#special {
-    width: 100px;
-    height: 100px;
-    background-color: lightpink;
+h1{
+    margin: 0;
+}
+
+body{
+    background-color: #dfe8ff;
+    color: #14213d;
+}
+
+#head_color{
+    background-color: #14213d;
+    padding: 20px 0;
+    text-align: center;
+}
+
+#myinfoBox{
+    width: 70%;
+    margin: 40px auto;
+    background-color: white;
+    border-radius: 24px;
+    overflow: hidden;
+}
+
+#main{
+    padding: 40px;
+}
+
+#topBox{
+    width: 100%;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+#myimg{
+    width: 30%;
+    border-radius: 24px;
+}
+#mytext{
+    flex: 1;
+}
+
+.myinfo{
+    width: 100%;
+    background-color: white;
+    border-bottom: 1px solid #b3cafb;
+    display: flex;
+    margin: 10px 0;
+    overflow: hidden;
+}
+
+.myinfo_title{
+    width: 20%;
+    padding: 10px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.myinfo_content{
+    width: 80%;
+    padding: 10px;
+}
+
+#targetBox{
+    width: 100%;
+    border: 1px solid #b3cafb;
+    border-radius: 24px;
+    padding: 0px 20px 20px 20px;
+    margin-top: 20px;
+}
+
+.target{
+    border-bottom: 1px solid #b3cafb;
+    display: inline;
+    margin: 10px;
+}
+
+.done{
+    text-decoration: line-through;
+    color: #5b6b8c;
+}
+
+@media (max-width: 768px) {
+    #myinfoBox {
+        width: 90%;
+        margin: 20px auto;
+    }
+
+    #main {
+        padding: 20px;
+    }
+
+    #topBox {
+        flex-direction: column;
+    }
+
+    #myimg {
+        width: 60%;
+    }
+    .myinfo_title{
+        width: 30%;
+    }
+    .myinfo_content{
+        width: 70%;
+    }
+    #mytext{
+        width: 100%;
+    }
 }
